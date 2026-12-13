@@ -28,11 +28,9 @@ Práctica de **Estructura de Datos** enfocada en implementar, comparar y analiza
 ## 📂 Estructura del Proyecto
 
 ```text
-parcial_2/
-├── src/
-│   └── parcial_2/
-│       └── OrdenamientoBurbuja.java   # Implementación de ambos métodos y pruebas en main
-└── README.md                          # Documentación de la práctica
+PracticaBurbuja-EstructuraDatos/
+├── OrdenamientoBurbuja.java   # Implementación de ambos métodos y pruebas en main
+└── README.md                  # Documentación de la práctica
 ```
 
 ---
